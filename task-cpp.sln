@@ -1,31 +1,74 @@
-﻿
-Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36518.9 d17.14
-MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "task-cpp", "task-cpp\task-cpp.vcxproj", "{DF50D65F-57FC-472C-8E51-3556BD433F27}"
-EndProject
-Global
-	GlobalSection(SolutionConfigurationPlatforms) = preSolution
-		Debug|x64 = Debug|x64
-		Debug|x86 = Debug|x86
-		Release|x64 = Release|x64
-		Release|x86 = Release|x86
-	EndGlobalSection
-	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{DF50D65F-57FC-472C-8E51-3556BD433F27}.Debug|x64.ActiveCfg = Debug|x64
-		{DF50D65F-57FC-472C-8E51-3556BD433F27}.Debug|x64.Build.0 = Debug|x64
-		{DF50D65F-57FC-472C-8E51-3556BD433F27}.Debug|x86.ActiveCfg = Debug|Win32
-		{DF50D65F-57FC-472C-8E51-3556BD433F27}.Debug|x86.Build.0 = Debug|Win32
-		{DF50D65F-57FC-472C-8E51-3556BD433F27}.Release|x64.ActiveCfg = Release|x64
-		{DF50D65F-57FC-472C-8E51-3556BD433F27}.Release|x64.Build.0 = Release|x64
-		{DF50D65F-57FC-472C-8E51-3556BD433F27}.Release|x86.ActiveCfg = Release|Win32
-		{DF50D65F-57FC-472C-8E51-3556BD433F27}.Release|x86.Build.0 = Release|Win32
-	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
-	EndGlobalSection
-	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {F874E430-DD58-4458-A050-587FF93A861F}
-	EndGlobalSection
-EndGlobal
+// 3] Write a C++ program to input two numbers and display their product and quotient.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a, b;
+    cout << "Enter two numbers: ";
+    cin >> a >> b;
+
+    cout << "Product = " << a * b << endl;
+    if (b != 0)
+        cout << "Quotient = " << a / b << endl;
+    else
+        cout << "Cannot divide by zero!" << endl;
+
+    return 0;
+}
+
+// 11] Write a C++ program to input two integers and swap their values without using a third variable.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+    cout << "Enter two integers: ";
+    cin >> a >> b;
+
+    a = a + b;
+    b = a - b;
+    a = a - b;
+
+    cout << "After swapping: a = " << a << ", b = " << b << endl;
+    return 0;
+}
+
+// 20] Write a C++ program to input three numbers and find the greatest among them.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+    cout << "Enter three numbers: ";
+    cin >> a >> b >> c;
+
+    if (a >= b && a >= c)
+        cout << "Greatest number is: " << a << endl;
+    else if (b >= a && b >= c)
+        cout << "Greatest number is: " << b << endl;
+    else
+        cout << "Greatest number is: " << c << endl;
+
+    return 0;
+}
+
+// 22] Write a C++ program to input an age and check if the person is eligible to vote (age >= 18).
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int age;
+    cout << "Enter your age: ";
+    cin >> age;
+
+    if (age >= 18)
+        cout << "You are eligible to vote." << endl;
+    else
+        cout << "You are not eligible to vote." << endl;
+
+    return 0;
+}
